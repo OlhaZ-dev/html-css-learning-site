@@ -4,22 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="40e080f6-ea5a-4eb5-9d31-abc556af3902" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/html-css-learning-site.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LICENSE" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/assets/desktop-view.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/audio/applause.mp3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/css/styles.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/html/about.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/html/gallery.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/html/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/html/submit.html" afterDir="false" />
+    <list default="true" id="40e080f6-ea5a-4eb5-9d31-abc556af3902" name="Changes" comment="added png file">
+      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -78,6 +65,39 @@
       <option name="presentableId" value="Default" />
       <updated>1764080192534</updated>
     </task>
+    <task id="LOCAL-00001" summary="version for xamk assignment">
+      <option name="closed" value="true" />
+      <created>1764325038117</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1764325038117</updated>
+    </task>
+    <task id="LOCAL-00002" summary="added png file">
+      <option name="closed" value="true" />
+      <created>1764325181347</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1764325181347</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="version for xamk assignment" />
+    <MESSAGE value="added png file" />
+    <option name="LAST_COMMIT_MESSAGE" value="added png file" />
   </component>
 </project>
