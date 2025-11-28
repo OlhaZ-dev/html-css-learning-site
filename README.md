@@ -25,6 +25,7 @@ This project was created as part of a web development assignment to demonstrate 
 ## File Structure
 
 ```
+index.html            # Auxiliary file, explanation in the code comment
 html/
 ├── index.html        # Home page (intro, video, quick links)
 ├── gallery.html      # Gallery page (10+ vintage images)
@@ -54,7 +55,12 @@ Here is a preview of the current layout:
 
 ---
 ## How to Use
+You can try viewing in two ways:
 
+### Option 1 — Online (easiest)
+No setup needed — just open[Olha-dev](https://olhaz-dev.github.io/html-css-learning-site/html/index.html) in a browser.  
+
+### Option 2 — Locally 
 1. Clone or download the project files.
 2. Open `index.html` in your browser to start exploring.
 
