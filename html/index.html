@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Rare Retro — Home</title>
+
+		<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+
+		<link rel="stylesheet" href="../css/styles.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="brand">
+				<h1>Rare Retro</h1>
+				<p class="tagline">Moments & Material Culture</p>
+			</div>
+
+			<!-- Main navigation -->
+			<nav class="main-nav" aria-label="Main navigation">
+				<ul>
+					<li><a href="index.html" class="active">Home</a></li>
+					<li><a href="gallery.html">Gallery</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="submit.html">Submit</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main class="container">
+			<section class="hero">
+				<h2>Step into a Timeless Archive of Retro Images</h2>
+				<p class="lead">A quiet corner for vintage photography, ephemera, and retro finds — browse and collect carefully chosen images that spark curiosity and make you linger.</p>
+
+				<p class="paragraph">
+					Rare Retro gathers evocative photographs, paper ephemera, and everyday objects from bygone decades. Each image is selected for atmosphere — the grain, the color, the small details that hint at a story.
+				</p>
+				<p class="paragraph">
+					Our collection is driven by curiosity: roadside antiques, faded family snapshots, and graphic ephemera that feel both personal and timeless. Wander by theme, era, or mood and discover new visual threads.
+				</p>
+				<p class="paragraph">
+					Want to contribute? Submit scans or photographs and include any provenance you have. We credit every contributor and aim to preserve context so each piece can be appreciated on its own terms.
+				</p>
+
+				<!-- YouTube sample video -->
+				<div class="media">
+					<iframe
+						width="560"
+						height="315"
+						src="https://www.youtube.com/embed/vRfB4dlvHOo?si=If2wPTu2W5cU26zq"
+						title="YouTube video player"
+						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+						referrerpolicy="strict-origin-when-cross-origin"
+						allowfullscreen
+					></iframe>
+				</div>
+			</section>
+
+			<!-- Quick links for demonstration bullet list -->
+			<aside class="quick-links">
+				<h3>Collector's compass</h3>
+				<ul>
+					<li><a href="gallery.html">View the collection</a></li>
+					<li><a href="submit.html">Contribute a find</a></li>
+					<li><a href="about.html">About the archive</a></li>
+				</ul>
+			</aside>
+		</main>
+
+		<footer class="site-footer">
+			<p>© <span id="year">2025</span> Rare Retro — All images credited to contributors</p>
+		</footer>
+
+		<script>
+			// I want to use JS script to set current year
+			document.getElementById('year').textContent = new Date().getFullYear();
+		</script>
+	</body>
+</html>

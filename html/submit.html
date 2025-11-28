@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Rare Retro — Submit</title>
+		<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+		<link rel="stylesheet" href="../css/styles.css" />
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="brand">
+				<h1>Rare Retro</h1>
+				<p class="tagline">Share your vintage treasure</p>
+			</div>
+			<nav class="main-nav" aria-label="Main navigation">
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="gallery.html">Gallery</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="submit.html" class="active">Submit</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main class="container">
+			<section class="submit-form">
+				<h2>Contribute to the Heritage</h2>
+				<p class="paragraph">Welcome, Collector! Please provide the image URL and a brief historical narrative about your found treasure.</p>
+
+				<form id="imageSubmit" action="#" method="post" novalidate>
+					<label for="name">Your esteemed name</label>
+					<input id="name" name="name" type="text" placeholder="Your name" required />
+
+					<label for="email">Contact correspondence (email)</label>
+					<input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+					<label for="imgUrl">Image link (URL source)</label>
+					<input id="imgUrl" name="imgUrl" type="url" placeholder="https://example.com/image.jpg" required />
+
+					<label for="title">Title of discovery</label>
+					<input id="title" name="title" type="text" placeholder="Title for the image" required />
+
+					<label for="desc">Brief description</label>
+					<textarea id="desc" name="desc" rows="4" placeholder="Describe the image" required></textarea>
+
+					<label for="license">Legal status / Licensing</label>
+					<select id="license" name="license" required>
+						<option value="">Select license</option>
+						<option value="public">Public domain</option>
+						<option value="cc">Creative Commons</option>
+						<option value="own">I own the rights</option>
+					</select>
+
+					<div class="form-actions">
+						<button type="submit" class="btn primary">Submit</button>
+						<button type="reset" class="btn">Clear fields</button>
+					</div>
+				</form>
+
+				<!-- audio sample, needs to replace later on more good example, current its only for skill demonstration -->
+				<div class="media audio-sample">
+					<audio controls>
+						<source src="../audio/applause.mp3" type="audio/mpeg" />
+					</audio>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<p class="paragraph">Thank you for sharing this collectible!</p>
+		</footer>
+
+		<script>
+			// js validation
+			document.getElementById('imageSubmit').addEventListener('submit', function (e) {
+			  // js pop-up alert
+			  e.preventDefault();
+			  alert('Form submitted (demo). Hook this to a backend or client-side storage to persist.');
+			});
+		</script>
+	</body>
+</html>
